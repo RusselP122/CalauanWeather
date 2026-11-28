@@ -321,7 +321,7 @@
     "filename": "MONITORING_LPA01_20261128_12Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA01_20261128_12Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-11-28T20:25:53.491498+00:00"
+    "timestamp": "2026-11-28T23:08:00.560916+00:00"
   },
   {
     "storm_id": "MONITORING_LPA02",
@@ -333,7 +333,7 @@
     "filename": "MONITORING_LPA02_20261128_12Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA02_20261128_12Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-11-28T20:25:55.202324+00:00"
+    "timestamp": "2026-11-28T23:08:01.485585+00:00"
   },
   {
     "storm_id": "MONITORING_LPA03",
@@ -345,6 +345,6 @@
     "filename": "MONITORING_LPA03_20261128_12Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA03_20261128_12Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-11-28T20:25:56.775744+00:00"
+    "timestamp": "2026-11-28T23:08:02.331178+00:00"
   }
 ]
