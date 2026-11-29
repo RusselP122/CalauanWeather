@@ -297,7 +297,7 @@
     "filename": "MONITORING_LPA02_20261129_00Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA02_20261129_00Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-11-29T07:40:05.427424+00:00"
+    "timestamp": "2026-11-29T07:48:26.513351+00:00"
   },
   {
     "storm_id": "MONITORING_LPA01",
@@ -309,6 +309,6 @@
     "filename": "MONITORING_LPA01_20261129_00Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA01_20261129_00Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-11-29T07:40:06.841011+00:00"
+    "timestamp": "2026-11-29T07:48:29.205244+00:00"
   }
 ]
