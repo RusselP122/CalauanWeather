@@ -1,65 +1,5 @@
 [
   {
-    "storm_id": "MONITORING_LPA02",
-    "atcf_id": "LPA02",
-    "init_date": "20261127",
-    "cycle": "06Z",
-    "model": "gdm_wncv3",
-    "unique_key": "MONITORING_LPA02_20261127T06Z",
-    "filename": "MONITORING_LPA02_20261127_06Z_gdm_wncv3.png",
-    "alt_filename": "MONITORING_LPA02_20261127_06Z_gdm_wncv3.png",
-    "is_monitoring": true,
-    "timestamp": "2026-11-27T13:48:28.612683+00:00"
-  },
-  {
-    "storm_id": "MONITORING_LPA01",
-    "atcf_id": "LPA01",
-    "init_date": "20261127",
-    "cycle": "06Z",
-    "model": "gdm_wncv3",
-    "unique_key": "MONITORING_LPA01_20261127T06Z",
-    "filename": "MONITORING_LPA01_20261127_06Z_gdm_wncv3.png",
-    "alt_filename": "MONITORING_LPA01_20261127_06Z_gdm_wncv3.png",
-    "is_monitoring": true,
-    "timestamp": "2026-11-27T13:48:30.385215+00:00"
-  },
-  {
-    "storm_id": "MONITORING_LPA01",
-    "atcf_id": "LPA01",
-    "init_date": "20261127",
-    "cycle": "06Z",
-    "model": "gdm_wnc_large",
-    "unique_key": "MONITORING_LPA01_20261127T06Z",
-    "filename": "MONITORING_LPA01_20261127_06Z_gdm_wnc_large.png",
-    "alt_filename": "MONITORING_LPA01_20261127_06Z_gdm_wnc_large.png",
-    "is_monitoring": true,
-    "timestamp": "2026-11-27T13:48:46.123846+00:00"
-  },
-  {
-    "storm_id": "MONITORING_LPA02",
-    "atcf_id": "LPA02",
-    "init_date": "20261127",
-    "cycle": "06Z",
-    "model": "gdm_wnc_large",
-    "unique_key": "MONITORING_LPA02_20261127T06Z",
-    "filename": "MONITORING_LPA02_20261127_06Z_gdm_wnc_large.png",
-    "alt_filename": "MONITORING_LPA02_20261127_06Z_gdm_wnc_large.png",
-    "is_monitoring": true,
-    "timestamp": "2026-11-27T13:48:49.474015+00:00"
-  },
-  {
-    "storm_id": "MONITORING_LPA03",
-    "atcf_id": "LPA03",
-    "init_date": "20261127",
-    "cycle": "06Z",
-    "model": "gdm_wnc_large",
-    "unique_key": "MONITORING_LPA03_20261127T06Z",
-    "filename": "MONITORING_LPA03_20261127_06Z_gdm_wnc_large.png",
-    "alt_filename": "MONITORING_LPA03_20261127_06Z_gdm_wnc_large.png",
-    "is_monitoring": true,
-    "timestamp": "2026-11-27T13:48:51.357484+00:00"
-  },
-  {
     "storm_id": "MONITORING_LPA01",
     "atcf_id": "LPA01",
     "init_date": "20261127",
@@ -310,5 +250,53 @@
     "alt_filename": "MONITORING_LPA01_20261129_00Z_gdm_wnc_large.png",
     "is_monitoring": true,
     "timestamp": "2026-11-29T07:48:29.205244+00:00"
+  },
+  {
+    "storm_id": "MONITORING_LPA01",
+    "atcf_id": "LPA01",
+    "init_date": "20261129",
+    "cycle": "06Z",
+    "model": "gdm_wncv3",
+    "unique_key": "MONITORING_LPA01_20261129T06Z",
+    "filename": "MONITORING_LPA01_20261129_06Z_gdm_wncv3.png",
+    "alt_filename": "MONITORING_LPA01_20261129_06Z_gdm_wncv3.png",
+    "is_monitoring": true,
+    "timestamp": "2026-11-29T13:40:44.109244+00:00"
+  },
+  {
+    "storm_id": "MONITORING_LPA01",
+    "atcf_id": "LPA01",
+    "init_date": "20261129",
+    "cycle": "06Z",
+    "model": "gdm_wnc_large",
+    "unique_key": "MONITORING_LPA01_20261129T06Z",
+    "filename": "MONITORING_LPA01_20261129_06Z_gdm_wnc_large.png",
+    "alt_filename": "MONITORING_LPA01_20261129_06Z_gdm_wnc_large.png",
+    "is_monitoring": true,
+    "timestamp": "2026-11-29T13:40:47.153140+00:00"
+  },
+  {
+    "storm_id": "MONITORING_LPA02",
+    "atcf_id": "LPA02",
+    "init_date": "20261129",
+    "cycle": "06Z",
+    "model": "gdm_wnc_large",
+    "unique_key": "MONITORING_LPA02_20261129T06Z",
+    "filename": "MONITORING_LPA02_20261129_06Z_gdm_wnc_large.png",
+    "alt_filename": "MONITORING_LPA02_20261129_06Z_gdm_wnc_large.png",
+    "is_monitoring": true,
+    "timestamp": "2026-11-29T13:40:48.780911+00:00"
+  },
+  {
+    "storm_id": "MONITORING_LPA03",
+    "atcf_id": "LPA03",
+    "init_date": "20261129",
+    "cycle": "06Z",
+    "model": "gdm_wnc_large",
+    "unique_key": "MONITORING_LPA03_20261129T06Z",
+    "filename": "MONITORING_LPA03_20261129_06Z_gdm_wnc_large.png",
+    "alt_filename": "MONITORING_LPA03_20261129_06Z_gdm_wnc_large.png",
+    "is_monitoring": true,
+    "timestamp": "2026-11-29T13:40:50.175799+00:00"
   }
 ]
