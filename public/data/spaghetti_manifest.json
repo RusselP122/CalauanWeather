@@ -297,7 +297,7 @@
     "filename": "MONITORING_LPA01_20261130_18Z_gdm_wncv3.png",
     "alt_filename": "MONITORING_LPA01_20261130_18Z_gdm_wncv3.png",
     "is_monitoring": true,
-    "timestamp": "2026-12-01T01:28:58.206650+00:00"
+    "timestamp": "2026-12-01T02:46:46.670283+00:00"
   },
   {
     "storm_id": "MONITORING_LPA02",
@@ -309,7 +309,7 @@
     "filename": "MONITORING_LPA02_20261130_18Z_gdm_wncv3.png",
     "alt_filename": "MONITORING_LPA02_20261130_18Z_gdm_wncv3.png",
     "is_monitoring": true,
-    "timestamp": "2026-12-01T01:28:59.325205+00:00"
+    "timestamp": "2026-12-01T02:46:48.132361+00:00"
   },
   {
     "storm_id": "MONITORING_LPA02",
@@ -321,7 +321,7 @@
     "filename": "MONITORING_LPA02_20261130_18Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA02_20261130_18Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-12-01T01:29:02.359619+00:00"
+    "timestamp": "2026-12-01T02:46:52.560424+00:00"
   },
   {
     "storm_id": "MONITORING_LPA01",
@@ -333,7 +333,7 @@
     "filename": "MONITORING_LPA01_20261130_18Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA01_20261130_18Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-12-01T01:29:05.329743+00:00"
+    "timestamp": "2026-12-01T02:46:56.983176+00:00"
   },
   {
     "storm_id": "MONITORING_LPA03",
@@ -345,6 +345,6 @@
     "filename": "MONITORING_LPA03_20261130_18Z_gdm_wnc_large.png",
     "alt_filename": "MONITORING_LPA03_20261130_18Z_gdm_wnc_large.png",
     "is_monitoring": true,
-    "timestamp": "2026-12-01T01:29:07.012050+00:00"
+    "timestamp": "2026-12-01T02:46:59.366406+00:00"
   }
 ]
