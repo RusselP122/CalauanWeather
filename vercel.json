@@ -1,13 +1,12 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
   "rewrites": [
     {
-      "source": "/api/generate-map",
-      "destination": "https://calauanweather.onrender.com/api/generate-map"
-    },
-    {
-      "source": "/((?!data/|api/).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
-  ],
-  "outputDirectory": "dist"
+  ]
 }

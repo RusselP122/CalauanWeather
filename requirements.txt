@@ -1,5 +1,0 @@
-requests
-pillow
-numpy
-matplotlib
-shapely
